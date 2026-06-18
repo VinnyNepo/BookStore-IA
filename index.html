@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookStore IA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <h1>📚 BookStore IA</h1>
+    </div>
+
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#catalogo">Livros</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+    </nav>
+
+    <div class="cart">
+        🛒 <span id="cart-count">0</span>
+    </div>
+</header>
+
+<section id="inicio" class="hero">
+    <h2>Descubra histórias incríveis</h2>
+    <p>Milhares de livros para expandir seu conhecimento.</p>
+    <button>Explorar Catálogo</button>
+</section>
+
+<section class="search-section">
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Pesquisar livros..."
+    >
+</section>
+
+<section id="catalogo">
+    <h2 class="section-title">Catálogo de Livros</h2>
+
+    <div class="books-container">
+
+        <div class="book">
+            <img src="https://picsum.photos/300/400?1">
+            <h3>Dom Casmurro</h3>
+            <p>Machado de Assis</p>
+            <span>R$ 29,90</span>
+            <button onclick="addCart()">Adicionar</button>
+        </div>
+
+        <div class="book">
+            <img src="https://picsum.photos/300/400?2">
+            <h3>O Hobbit</h3>
+            <p>J. R. R. Tolkien</p>
+            <span>R$ 49,90</span>
+            <button onclick="addCart()">Adicionar</button>
+        </div>
+
+        <div class="book">
+            <img src="https://picsum.photos/300/400?3">
+            <h3>1984</h3>
+            <p>George Orwell</p>
+            <span>R$ 39,90</span>
+            <button onclick="addCart()">Adicionar</button>
+        </div>
+
+        <div class="book">
+            <img src="https://picsum.photos/300/400?4">
+            <h3>Harry Potter</h3>
+            <p>J. K. Rowling</p>
+            <span>R$ 59,90</span>
+            <button onclick="addCart()">Adicionar</button>
+        </div>
+
+        <div class="book">
+            <img src="https://picsum.photos/300/400?5">
+            <h3>O Pequeno Príncipe</h3>
+            <p>Antoine de Saint-Exupéry</p>
+            <span>R$ 24,90</span>
+            <button onclick="addCart()">Adicionar</button>
+        </div>
+
+        <div class="book">
+            <img src="https://picsum.photos/300/400?6">
+            <h3>O Alquimista</h3>
+            <p>Paulo Coelho</p>
+            <span>R$ 34,90</span>
+            <button onclick="addCart()">Adicionar</button>
+        </div>
+
+        <div class="book">
+            <img src="https://picsum.photos/300/400?7">
+            <h3>A Revolução dos Bichos</h3>
+            <p>George Orwell</p>
+            <span>R$ 32,90</span>
+            <button onclick="addCart()">Adicionar</button>
+        </div>
+
+        <div class="book">
+            <img src="https://picsum.photos/300/400?8">
+            <h3>O Senhor dos Anéis</h3>
+            <p>Tolkien</p>
+            <span>R$ 79,90</span>
+            <button onclick="addCart()">Adicionar</button>
+        </div>
+
+    </div>
+</section>
+
+<section id="sobre" class="about">
+    <h2>Sobre a BookStore IA</h2>
+
+    <p>
+        Projeto desenvolvido com Inteligência Artificial
+        utilizando Prompt Engineering para criação de uma
+        loja virtual moderna e funcional.
+    </p>
+</section>
+
+<section id="contato" class="contact">
+    <h2>Contato</h2>
+
+    <form>
+        <input type="text" placeholder="Nome">
+
+        <input type="email" placeholder="Email">
+
+        <textarea placeholder="Mensagem"></textarea>
+
+        <button type="submit">
+            Enviar
+        </button>
+    </form>
+</section>
+
+<footer>
+    <p>
+        © 2026 BookStore IA - Desenvolvido com IA Generativa
+    </p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
